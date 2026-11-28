@@ -2,11 +2,13 @@
 
 int main()
 {
-    int a;
+    int age;
 
-    scanf("%d", &a);
+    printf("enter your age ");
 
-    printf("your number%d", a);
+    scanf(" %d", &age);
+
+    printf("your age %d \n", age);
 
     return 0;
 }
